@@ -1,0 +1,280 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.1.0/schema.json",
+    "https://stac-extensions.github.io/proj/v1.1.0/schema.json",
+    "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/raster/v1.1.0/schema.json"
+  ],
+  "id": "20260222_070454_70_2538",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          62.2,
+          34.359
+        ],
+        [
+          62.2,
+          34.333
+        ],
+        [
+          62.182,
+          34.333
+        ],
+        [
+          62.182,
+          34.359
+        ],
+        [
+          62.2,
+          34.359
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    62.182,
+    34.333,
+    62.2,
+    34.359
+  ],
+  "properties": {
+    "datetime": "2026-02-22T07:04:54.707809Z",
+    "platform": "2538",
+    "constellation": "planetscope",
+    "gsd": 3.7,
+    "eo:cloud_cover": 0,
+    "view:off_nadir": 0.6,
+    "view:sun_azimuth": 159.4,
+    "view:sun_elevation": 43.3,
+    "view:azimuth": 113.5,
+    "pl:item_type": "PSScene",
+    "pl:clear_percent": 100,
+    "pl:quality_category": "standard",
+    "pl:strip_id": "8616389",
+    "pl:pixel_resolution": 3,
+    "pl:publishing_stage": "finalized",
+    "pl:clipped": true,
+    "heritage:site": "Herat, Afghanistan",
+    "heritage:series": "planetscope",
+    "heritage:year": 2026,
+    "heritage:aoi_cover": 1.0,
+    "providers": [
+      {
+        "name": "Planet Labs PBC",
+        "roles": [
+          "producer",
+          "processor",
+          "licensor"
+        ],
+        "url": "https://www.planet.com/"
+      }
+    ],
+    "license": "CC-BY-NC-4.0",
+    "proj:epsg": 32641,
+    "proj:shape": [
+      966,
+      561
+    ],
+    "proj:transform": [
+      3.0,
+      0.0,
+      424752.0,
+      0.0,
+      -3.0,
+      3802266.0
+    ]
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "https://data.source.coop/planet/heritage-hackathon-2026/herat-afghanistan/planetscope/2026/20260222_070454_70_2538/20260222_070454_70_2538.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "license",
+      "href": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "type": "text/html",
+      "title": "CC BY-NC 4.0"
+    }
+  ],
+  "assets": {
+    "analytic_sr": {
+      "href": "./20260222_070454_70_2538_3B_AnalyticMS_SR_clip.tif",
+      "title": "Surface reflectance, 4-band, 16-bit (scaled x10000) (clipped to AOI)",
+      "roles": [
+        "data",
+        "reflectance"
+      ],
+      "type": "image/tiff; application=geotiff",
+      "eo:bands": [
+        {
+          "name": "blue"
+        },
+        {
+          "name": "green"
+        },
+        {
+          "name": "red"
+        },
+        {
+          "name": "nir"
+        }
+      ],
+      "raster:bands": [
+        {
+          "data_type": "uint16",
+          "nodata": 0.0
+        },
+        {
+          "data_type": "uint16",
+          "nodata": 0.0
+        },
+        {
+          "data_type": "uint16",
+          "nodata": 0.0
+        },
+        {
+          "data_type": "uint16",
+          "nodata": 0.0
+        }
+      ],
+      "file:size": 3290258,
+      "file:checksum": "d510e48fa47efbfada7ea1b46098d4e7ed7b"
+    },
+    "analytic_metadata": {
+      "href": "./20260222_070454_70_2538_3B_AnalyticMS_metadata_clip.xml",
+      "title": "Analytic product metadata (XML) (clipped to AOI)",
+      "roles": [
+        "metadata"
+      ],
+      "type": "application/xml",
+      "file:size": 9077,
+      "file:checksum": "d510a922b30bf0768e906ca6a5fe1c03760f"
+    },
+    "visual": {
+      "href": "./20260222_070454_70_2538_3B_Visual_clip.tif",
+      "title": "Visual (RGB) product, 8-bit with alpha (clipped to AOI)",
+      "roles": [
+        "visual"
+      ],
+      "type": "image/tiff; application=geotiff",
+      "eo:bands": [
+        {
+          "name": "red"
+        },
+        {
+          "name": "green"
+        },
+        {
+          "name": "blue"
+        },
+        {
+          "name": "alpha"
+        }
+      ],
+      "raster:bands": [
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        }
+      ],
+      "file:size": 1833542,
+      "file:checksum": "d510ebd9c9e5ba7a47c278404bad859a642e"
+    },
+    "udm2": {
+      "href": "./20260222_070454_70_2538_3B_udm2_clip.tif",
+      "title": "Usable Data Mask 2 (8-band) (clipped to AOI)",
+      "roles": [
+        "data-mask"
+      ],
+      "type": "image/tiff; application=geotiff",
+      "eo:bands": [
+        {
+          "name": "clear"
+        },
+        {
+          "name": "snow"
+        },
+        {
+          "name": "shadow"
+        },
+        {
+          "name": "haze_light"
+        },
+        {
+          "name": "haze_heavy"
+        },
+        {
+          "name": "cloud"
+        },
+        {
+          "name": "confidence"
+        },
+        {
+          "name": "udm1"
+        }
+      ],
+      "raster:bands": [
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        }
+      ],
+      "file:size": 75571,
+      "file:checksum": "d510b3d165b660dd195f47d815a922bca6f4"
+    },
+    "metadata": {
+      "href": "./20260222_070454_70_2538_metadata.json",
+      "title": "Planet item metadata (JSON)",
+      "roles": [
+        "metadata"
+      ],
+      "type": "application/json",
+      "file:size": 1648,
+      "file:checksum": "d510890d0d50ed110533c88990bb0ba6cb64"
+    }
+  }
+}

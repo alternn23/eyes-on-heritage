@@ -1,0 +1,285 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.1.0/schema.json",
+    "https://stac-extensions.github.io/proj/v1.1.0/schema.json",
+    "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/raster/v1.1.0/schema.json"
+  ],
+  "id": "20220819_060315_ssc4_u0001",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          62.2,
+          34.359
+        ],
+        [
+          62.2,
+          34.333
+        ],
+        [
+          62.182,
+          34.333
+        ],
+        [
+          62.182,
+          34.359
+        ],
+        [
+          62.2,
+          34.359
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    62.182,
+    34.333,
+    62.2,
+    34.359
+  ],
+  "properties": {
+    "datetime": "2022-08-19T06:03:15.125Z",
+    "platform": "SSC4",
+    "constellation": "skysat",
+    "gsd": 0.68,
+    "eo:cloud_cover": 0,
+    "view:off_nadir": 12.3,
+    "view:sun_azimuth": 123.7,
+    "view:sun_elevation": 56.8,
+    "view:azimuth": 284,
+    "pl:item_type": "SkySatCollect",
+    "pl:clear_percent": 100,
+    "pl:quality_category": "standard",
+    "pl:strip_id": "s104_20220819T060315Z",
+    "pl:pixel_resolution": 0.5,
+    "pl:publishing_stage": "finalized",
+    "pl:clipped": true,
+    "heritage:site": "Herat, Afghanistan",
+    "heritage:series": "skysat-pelican",
+    "heritage:year": 2022,
+    "heritage:aoi_cover": 1.0,
+    "providers": [
+      {
+        "name": "Planet Labs PBC",
+        "roles": [
+          "producer",
+          "processor",
+          "licensor"
+        ],
+        "url": "https://www.planet.com/"
+      }
+    ],
+    "license": "CC-BY-NC-4.0",
+    "proj:epsg": 32641,
+    "proj:shape": [
+      5793,
+      3358
+    ],
+    "proj:transform": [
+      0.5,
+      0.0,
+      424754.5,
+      0.0,
+      -0.5,
+      3802265.5
+    ]
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "https://data.source.coop/planet/heritage-hackathon-2026/herat-afghanistan/skysat-pelican/2022/20220819_060315_ssc4_u0001/20220819_060315_ssc4_u0001.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "license",
+      "href": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "type": "text/html",
+      "title": "CC BY-NC 4.0"
+    }
+  ],
+  "assets": {
+    "metadata": {
+      "href": "./20220819_060315_ssc4_u0001_metadata.json",
+      "title": "Planet item metadata (JSON)",
+      "roles": [
+        "metadata"
+      ],
+      "type": "application/json",
+      "file:size": 1559,
+      "file:checksum": "d51016e5d35147fc2db694a7b3c23c83e81c"
+    },
+    "pansharpened": {
+      "href": "./20220819_060315_ssc4_u0001_pansharpened_clip.tif",
+      "title": "Pansharpened multispectral, 16-bit (clipped to AOI)",
+      "roles": [
+        "data"
+      ],
+      "type": "image/tiff; application=geotiff",
+      "eo:bands": [
+        {
+          "name": "blue"
+        },
+        {
+          "name": "green"
+        },
+        {
+          "name": "red"
+        },
+        {
+          "name": "nir"
+        }
+      ],
+      "raster:bands": [
+        {
+          "data_type": "uint16",
+          "nodata": 0.0
+        },
+        {
+          "data_type": "uint16",
+          "nodata": 0.0
+        },
+        {
+          "data_type": "uint16",
+          "nodata": 0.0
+        },
+        {
+          "data_type": "uint16",
+          "nodata": 0.0
+        }
+      ],
+      "file:size": 84488293,
+      "file:checksum": "d510dc3874ea34f3da84ba9f11eb256251aa"
+    },
+    "udm2": {
+      "href": "./20220819_060315_ssc4_u0001_pansharpened_udm2_clip.tif",
+      "title": "Usable Data Mask 2 (8-band) (clipped to AOI)",
+      "roles": [
+        "data-mask"
+      ],
+      "type": "image/tiff; application=geotiff",
+      "eo:bands": [
+        {
+          "name": "clear"
+        },
+        {
+          "name": "snow"
+        },
+        {
+          "name": "shadow"
+        },
+        {
+          "name": "haze_light"
+        },
+        {
+          "name": "haze_heavy"
+        },
+        {
+          "name": "cloud"
+        },
+        {
+          "name": "confidence"
+        },
+        {
+          "name": "udm1"
+        }
+      ],
+      "raster:bands": [
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        }
+      ],
+      "file:size": 2449909,
+      "file:checksum": "d5101212d5e3e537c4f770a412a1c3cb31d5"
+    },
+    "udm": {
+      "href": "./20220819_060315_ssc4_u0001_pansharpened_udm_clip.tif",
+      "title": "Legacy single-band Usable Data Mask (clipped to AOI)",
+      "roles": [
+        "data-mask"
+      ],
+      "type": "image/tiff; application=geotiff",
+      "raster:bands": [
+        {
+          "data_type": "uint8",
+          "nodata": 1.0
+        }
+      ],
+      "file:size": 166664,
+      "file:checksum": "d510fde9b165b68d3391ffc8a722a6c82f76"
+    },
+    "visual": {
+      "href": "./20220819_060315_ssc4_u0001_visual_clip.tif",
+      "title": "Visual (RGB) product, 8-bit with alpha (clipped to AOI)",
+      "roles": [
+        "visual"
+      ],
+      "type": "image/tiff; application=geotiff",
+      "eo:bands": [
+        {
+          "name": "red"
+        },
+        {
+          "name": "green"
+        },
+        {
+          "name": "blue"
+        },
+        {
+          "name": "alpha"
+        }
+      ],
+      "raster:bands": [
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        }
+      ],
+      "file:size": 37972105,
+      "file:checksum": "d510d9d0c40b70e0171d60fd158097d477b4"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+    "id": "20200226_111642_ssc6_u0001",
+    "type": "Feature",
+    "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+            [
+                [
+                    37.17760378757755,
+                    36.19151767200697
+                ],
+                [
+                    37.15103666055151,
+                    36.19151767200697
+                ],
+                [
+                    37.15078313545698,
+                    36.2108700875558
+                ],
+                [
+                    37.17751890857747,
+                    36.21095496302602
+                ],
+                [
+                    37.17760378757755,
+                    36.19151767200697
+                ]
+            ]
+        ]
+    },
+    "properties": {
+        "acquired": "2020-02-26T11:16:42.875Z",
+        "clear_confidence_percent": 97,
+        "clear_percent": 99,
+        "cloud_cover": 0,
+        "cloud_percent": 0,
+        "ground_control_ratio": 1,
+        "gsd": 0.89,
+        "heavy_haze_percent": 0,
+        "item_type": "SkySatCollect",
+        "light_haze_percent": 0,
+        "pixel_resolution": 0.5,
+        "provider": "skysat",
+        "published": "2020-02-26T17:34:13Z",
+        "publishing_stage": "finalized",
+        "quality_category": "standard",
+        "satellite_azimuth": 285.5,
+        "satellite_id": "SSC6",
+        "shadow_percent": 1,
+        "snow_ice_percent": 1,
+        "strip_id": "s106_20200226T111642Z",
+        "sun_azimuth": 210.4,
+        "sun_elevation": 40,
+        "updated": "2020-02-26T17:34:13Z",
+        "view_angle": 31.1,
+        "visible_confidence_percent": 80,
+        "visible_percent": 100
+    }
+}

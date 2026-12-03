@@ -1,0 +1,90 @@
+{
+  "type": "Catalog",
+  "stac_version": "1.0.0",
+  "id": "herat-afghanistan-planetscope",
+  "title": "Herat, Afghanistan \u2014 PlanetScope yearly series",
+  "description": "One PlanetScope scene per year, clipped to the site AOI (10 scenes, 2017-08-30 to 2026-02-22). Each scene is in <year>/<scene-id>/.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "https://data.source.coop/planet/heritage-hackathon-2026/herat-afghanistan/planetscope/catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "license",
+      "href": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "type": "text/html",
+      "title": "CC BY-NC 4.0"
+    },
+    {
+      "rel": "item",
+      "href": "./2017/20170830_055130_0f43/20170830_055130_0f43.json",
+      "type": "application/geo+json",
+      "title": "2017 \u2014 PlanetScope 2017-08-30"
+    },
+    {
+      "rel": "item",
+      "href": "./2018/20180816_060040_1051/20180816_060040_1051.json",
+      "type": "application/geo+json",
+      "title": "2018 \u2014 PlanetScope 2018-08-16"
+    },
+    {
+      "rel": "item",
+      "href": "./2019/20190807_064038_31_1062/20190807_064038_31_1062.json",
+      "type": "application/geo+json",
+      "title": "2019 \u2014 PlanetScope 2019-08-07"
+    },
+    {
+      "rel": "item",
+      "href": "./2020/20200808_054919_04_2277/20200808_054919_04_2277.json",
+      "type": "application/geo+json",
+      "title": "2020 \u2014 PlanetScope 2020-08-08"
+    },
+    {
+      "rel": "item",
+      "href": "./2021/20210805_054637_65_2439/20210805_054637_65_2439.json",
+      "type": "application/geo+json",
+      "title": "2021 \u2014 PlanetScope 2021-08-05"
+    },
+    {
+      "rel": "item",
+      "href": "./2022/20220831_062141_32_227b/20220831_062141_32_227b.json",
+      "type": "application/geo+json",
+      "title": "2022 \u2014 PlanetScope 2022-08-31"
+    },
+    {
+      "rel": "item",
+      "href": "./2023/20230811_054335_52_24c1/20230811_054335_52_24c1.json",
+      "type": "application/geo+json",
+      "title": "2023 \u2014 PlanetScope 2023-08-11"
+    },
+    {
+      "rel": "item",
+      "href": "./2024/20240811_055547_89_24c5/20240811_055547_89_24c5.json",
+      "type": "application/geo+json",
+      "title": "2024 \u2014 PlanetScope 2024-08-11"
+    },
+    {
+      "rel": "item",
+      "href": "./2025/20250825_071352_70_24cb/20250825_071352_70_24cb.json",
+      "type": "application/geo+json",
+      "title": "2025 \u2014 PlanetScope 2025-08-25"
+    },
+    {
+      "rel": "item",
+      "href": "./2026/20260222_070454_70_2538/20260222_070454_70_2538.json",
+      "type": "application/geo+json",
+      "title": "2026 \u2014 PlanetScope 2026-02-22"
+    }
+  ]
+}

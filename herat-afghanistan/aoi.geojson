@@ -1,0 +1,40 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Herat, Afghanistan",
+        "slug": "herat-afghanistan",
+        "area_km2": 4.78
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              62.2,
+              34.333
+            ],
+            [
+              62.2,
+              34.359
+            ],
+            [
+              62.182,
+              34.359
+            ],
+            [
+              62.182,
+              34.333
+            ],
+            [
+              62.2,
+              34.333
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

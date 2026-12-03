@@ -1,0 +1,90 @@
+{
+  "type": "Catalog",
+  "stac_version": "1.0.0",
+  "id": "aleppo-syria-planetscope",
+  "title": "Aleppo, Syria \u2014 PlanetScope yearly series",
+  "description": "One PlanetScope scene per year, clipped to the site AOI (10 scenes, 2017-08-14 to 2026-02-21). Each scene is in <year>/<scene-id>/.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "https://data.source.coop/planet/heritage-hackathon-2026/aleppo-syria/planetscope/catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "license",
+      "href": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "type": "text/html",
+      "title": "CC BY-NC 4.0"
+    },
+    {
+      "rel": "item",
+      "href": "./2017/20170814_083324_1053/20170814_083324_1053.json",
+      "type": "application/geo+json",
+      "title": "2017 \u2014 PlanetScope 2017-08-14"
+    },
+    {
+      "rel": "item",
+      "href": "./2018/20180813_073953_104a/20180813_073953_104a.json",
+      "type": "application/geo+json",
+      "title": "2018 \u2014 PlanetScope 2018-08-13"
+    },
+    {
+      "rel": "item",
+      "href": "./2019/20190806_082113_31_1069/20190806_082113_31_1069.json",
+      "type": "application/geo+json",
+      "title": "2019 \u2014 PlanetScope 2019-08-06"
+    },
+    {
+      "rel": "item",
+      "href": "./2020/20200818_073254_08_2277/20200818_073254_08_2277.json",
+      "type": "application/geo+json",
+      "title": "2020 \u2014 PlanetScope 2020-08-18"
+    },
+    {
+      "rel": "item",
+      "href": "./2021/20210820_081723_88_2426/20210820_081723_88_2426.json",
+      "type": "application/geo+json",
+      "title": "2021 \u2014 PlanetScope 2021-08-20"
+    },
+    {
+      "rel": "item",
+      "href": "./2022/20220815_075251_44_249c/20220815_075251_44_249c.json",
+      "type": "application/geo+json",
+      "title": "2022 \u2014 PlanetScope 2022-08-15"
+    },
+    {
+      "rel": "item",
+      "href": "./2023/20230826_080342_57_2477/20230826_080342_57_2477.json",
+      "type": "application/geo+json",
+      "title": "2023 \u2014 PlanetScope 2023-08-26"
+    },
+    {
+      "rel": "item",
+      "href": "./2024/20240817_082544_75_24e6/20240817_082544_75_24e6.json",
+      "type": "application/geo+json",
+      "title": "2024 \u2014 PlanetScope 2024-08-17"
+    },
+    {
+      "rel": "item",
+      "href": "./2025/20250730_084038_71_24e5/20250730_084038_71_24e5.json",
+      "type": "application/geo+json",
+      "title": "2025 \u2014 PlanetScope 2025-07-30"
+    },
+    {
+      "rel": "item",
+      "href": "./2026/20260221_091009_70_24ed/20260221_091009_70_24ed.json",
+      "type": "application/geo+json",
+      "title": "2026 \u2014 PlanetScope 2026-02-21"
+    }
+  ]
+}

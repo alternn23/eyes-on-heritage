@@ -1,0 +1,131 @@
+# cid class before after confidence note   (round 2)
+# Derna: green->bare mud alone is NOT labelled soil_sealing here (only when a paved/built surface follows), to stay close to the official definition.
+Y000 soil_sealing 2022 2025 high bare lot paved as car park
+Y001 soil_sealing 2022 2025 medium garden replaced by walled concrete slab
+Y002 destruction 2022 2025 high houses and trees cleared after flood
+Y003 destruction 2022 2025 high houses removed, new road through block
+Y005 construction 2022 2025 medium walled structure built on rubble ground
+Y006 soil_sealing 2022 2025 high rubble ground paved as road
+Y008 soil_sealing 2022 2025 medium dirt parking area paved as road
+Y009 soil_sealing 2022 2025 high bare lot turned into paved/landscaped square
+Y010 soil_sealing 2022 2025 high rubble lot paved as plaza and road median
+Y011 construction 2022 2025 high houses replaced by large new building
+Y016 destruction 2022 2025 medium buildings cleared
+Y017 construction 2022 2025 medium new white building on bare lot
+Y018 destruction 2022 2025 high building demolished, foundations visible
+Y020 destruction 2022 2025 high houses and gardens cleared
+Y021 construction 2022 2025 medium new structure on open lot
+Y023 soil_sealing 2022 2025 medium fields replaced by road and buildings
+Y024 construction 2022 2025 high new white building on bare plot
+Y027 soil_sealing 2022 2025 medium green verge replaced by widened road
+Y028 soil_sealing 2022 2025 high park with trees replaced by new road
+Y029 construction 2022 2025 high new building on rubble lot
+Y030 destruction 2022 2025 high houses cleared for new road
+Y031 construction 2022 2025 medium flood-hit houses rebuilt
+Y033 destruction 2022 2025 high building demolished, foundations visible
+Y034 soil_sealing 2022 2025 medium dirt shoulder paved, road widened
+Y036 destruction 2022 2025 medium houses cleared
+Y040 construction 2021 2022 high courtyard houses replaced by large white-roofed building
+Y038 no_change 2022 2025 medium street/parking: only cars differ
+Y042 no_change 2021 2022 high same building, lighting differs only
+Y044 construction 2021 2022 medium new white-roofed building beside fields
+Y045 soil_sealing 2021 2022 medium grass/dirt pitch resurfaced as hard sports court
+Y072 construction 2021 2022 medium new white roof in courtyard
+Y047 no_change 2021 2022 medium same houses, sharper/blurrier image only
+Y049 no_change 2021 2022 medium same houses, lighting differs
+Y052 no_change 2021 2022 medium same houses, lighting differs
+Y054 no_change 2021 2022 medium same houses, lighting differs
+Y057 no_change 2021 2022 medium same block, cars differ
+Y060 no_change 2021 2022 medium same block, lighting differs
+Y064 no_change 2021 2022 medium same block, lighting differs
+Y068 no_change 2021 2022 medium same lot, cars differ
+Y070 no_change 2021 2022 high same white-roofed hall
+Y073 no_change 2021 2022 medium same block, lighting differs
+Y080 construction 2022 2025 medium flood-hit houses replaced by new building
+Y081 construction 2022 2025 high walled bare compound built up with white buildings
+Y082 soil_sealing 2022 2025 medium shore replaced by concrete seafront promenade
+Y083 destruction 2022 2025 medium houses gone, bare lot
+Y084 destruction 2022 2025 medium buildings cleared to bare lot
+Y085 construction 2022 2025 medium new house after flood
+Y086 destruction 2022 2025 high houses removed, new road
+Y091 soil_sealing 2022 2025 medium field replaced by road and buildings
+Y094 destruction 2022 2025 high houses removed, area paved as car park
+Y097 destruction 2022 2025 medium riverside houses removed for wadi channel
+Y101 destruction 2022 2025 high houses removed, new road
+Y111 no_change 2022 2025 medium landscaped square same before/after flood clean-up
+Y116 no_change 2022 2025 medium square layout unchanged
+# Agadez 2020 image has strong roof glare: bright roofs in 2020 already existed in 2019 and 2021 -> hard no_change examples.
+Y120 no_change 2019 2020 medium existing roof, glare in 2020
+Y121 no_change 2019 2020 medium existing roof, glare in 2020
+Y122 no_change 2019 2020 medium existing roof, glare in 2020
+Y123 no_change 2019 2020 medium existing roof, glare in 2020
+Y124 no_change 2019 2020 medium existing roof, glare in 2020
+Y128 no_change 2019 2020 medium existing roof, glare in 2020
+Y130 no_change 2019 2020 medium existing roof, glare in 2020
+Y133 no_change 2019 2020 medium existing roof, glare in 2020
+Y139 no_change 2019 2020 medium existing roof, glare in 2020
+Y141 no_change 2019 2020 medium existing roof, glare in 2020
+Y143 no_change 2019 2020 medium existing roof, glare in 2020
+Y147 no_change 2019 2020 medium existing roof, glare in 2020
+# Agadez 2020 image is darker/browner overall: lighting-only differences -> hard no_change
+Y155 no_change 2020 2023 medium same buildings, image tone differs
+Y157 no_change 2020 2023 medium same buildings, image tone differs
+Y158 no_change 2020 2023 medium same buildings, image tone differs
+Y161 no_change 2020 2023 medium same buildings, image tone differs
+Y166 no_change 2020 2023 medium same buildings, image tone differs
+Y171 no_change 2020 2023 medium same buildings, image tone differs
+Y176 no_change 2020 2023 high same long roofs, image tone differs
+Y159 construction 2023 2025 medium buildings built inside walled empty compound
+Y185 construction 2023 2025 medium courtyard roofed (white)
+Y192 construction 2023 2025 high large white-roofed building on open plot
+Y193 construction 2022 2023 medium compound built on sparse plot
+Y182 no_change 2023 2025 high same building, lighting differs
+Y186 no_change 2023 2025 high same roofs, lighting differs
+Y198 construction 2022 2025 medium new white-roofed building on strip
+Y200 construction 2023 2025 high new building on open plot
+Y202 construction 2023 2025 medium new white-roofed structure in compound
+Y203 construction 2022 2023 medium compound with buildings built on open ground
+Y206 construction 2023 2025 medium new bright roof in courtyard
+Y209 construction 2023 2025 medium new buildings along road on open sand
+Y219 construction 2022 2023 medium new building on open plot
+Y225 construction 2022 2023 medium courtyard plot built over
+Y228 construction 2022 2023 medium new houses on open ground
+Y230 construction 2022 2023 medium new buildings on open plot
+Y220 no_change 2021 2022 high same walled building
+Y224 no_change 2021 2022 high same hall roof
+Y231 no_change 2021 2022 medium same building, lighting differs
+Y239 no_change 2021 2022 medium same roofs, lighting differs
+# Timbuktu 2021 image is very high-contrast/dark: hard no_change examples
+Y244 no_change 2019 2021 high same blue-roofed buildings
+Y255 no_change 2019 2021 high same white long building
+Y258 no_change 2019 2021 medium same block, contrast differs
+Y260 no_change 2019 2021 medium same block, contrast differs
+Y262 no_change 2019 2021 high same monument/roundabout
+Y266 no_change 2019 2021 medium same sports court, paint faded
+Y268 no_change 2019 2021 high same garden and monument
+Y276 no_change 2021 2023 medium same compound, contrast differs
+Y278 no_change 2021 2023 high same building
+Y283 no_change 2021 2023 medium same building, contrast differs
+Y288 no_change 2021 2023 high same building
+Y296 no_change 2021 2023 medium same buildings
+Y271 construction 2021 2023 medium courtyard roofed (white)
+Y273 construction 2021 2023 medium new white-roofed structure
+Y280 construction 2023 2024 medium foundations/walls built on open ground
+Y321 construction 2023 2025 high new long white roof in courtyard
+Y322 construction 2023 2025 medium new blue-roofed structure
+# Timbuktu 2025 image is bluish/hazy: hard no_change
+Y315 no_change 2023 2025 medium same block, colour cast in 2025
+Y325 no_change 2023 2025 medium same block, haze in 2025
+# Marrakesh: images differ mainly by off-nadir angle/lighting -> hard no_change examples in the dense medina
+Y332 no_change 2019 2021 high same riad and courtyard, view angle differs
+Y339 no_change 2019 2021 high same riad, view angle differs
+Y340 no_change 2019 2021 medium same block, view angle differs
+Y341 no_change 2019 2021 medium same block, view angle differs
+Y347 no_change 2019 2021 medium same block, view angle differs
+Y351 no_change 2021 2023 medium same building, lighting differs
+Y359 no_change 2021 2023 high same market hall roof
+Y364 no_change 2021 2023 medium square: only market tents moved
+Y365 no_change 2021 2023 medium same building, view angle differs
+Y384 no_change 2023 2025 medium same street block, haze differs
+Y385 no_change 2023 2025 medium same block, haze differs
+Y380 construction 2023 2025 medium rubble site rebuilt with white-roofed structure

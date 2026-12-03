@@ -1,0 +1,294 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.1.0/schema.json",
+    "https://stac-extensions.github.io/proj/v1.1.0/schema.json",
+    "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/raster/v1.1.0/schema.json"
+  ],
+  "id": "20240226_123821_ssc7_u0004",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          22.63816352563073,
+          32.77815125739887
+        ],
+        [
+          22.65421070343624,
+          32.76842714666896
+        ],
+        [
+          22.645176088144574,
+          32.76054588652091
+        ],
+        [
+          22.632248899243194,
+          32.76751407384693
+        ],
+        [
+          22.637799052404223,
+          32.77753142345464
+        ],
+        [
+          22.63782235510114,
+          32.77752449808087
+        ],
+        [
+          22.63816352563073,
+          32.77815125739887
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    22.632249,
+    32.760546,
+    22.654211,
+    32.778151
+  ],
+  "properties": {
+    "datetime": "2024-02-26T12:38:21.25Z",
+    "platform": "SSC7",
+    "constellation": "skysat",
+    "gsd": 0.78,
+    "eo:cloud_cover": 39,
+    "view:off_nadir": 21.7,
+    "view:sun_azimuth": 218.9,
+    "view:sun_elevation": 40.1,
+    "view:azimuth": 40.9,
+    "pl:item_type": "SkySatCollect",
+    "pl:clear_percent": 39,
+    "pl:quality_category": "standard",
+    "pl:strip_id": "s107_20240226T123821Z",
+    "pl:pixel_resolution": 0.5,
+    "pl:publishing_stage": "finalized",
+    "pl:clipped": true,
+    "heritage:site": "Derna, Libya",
+    "heritage:series": "skysat-pelican",
+    "heritage:year": 2024,
+    "heritage:aoi_cover": 0.9999,
+    "description": "Only full-coverage collect that year; cloud over the southern (old town) half of the AOI",
+    "providers": [
+      {
+        "name": "Planet Labs PBC",
+        "roles": [
+          "producer",
+          "processor",
+          "licensor"
+        ],
+        "url": "https://www.planet.com/"
+      }
+    ],
+    "license": "CC-BY-NC-4.0",
+    "proj:epsg": 32634,
+    "proj:shape": [
+      3886,
+      4112
+    ],
+    "proj:transform": [
+      0.5,
+      0.0,
+      652885.0,
+      0.0,
+      -0.5,
+      3627882.0
+    ]
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "https://data.source.coop/planet/heritage-hackathon-2026/derna-libya/skysat-pelican/2024/20240226_123821_ssc7_u0004/20240226_123821_ssc7_u0004.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "license",
+      "href": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "type": "text/html",
+      "title": "CC BY-NC 4.0"
+    }
+  ],
+  "assets": {
+    "metadata": {
+      "href": "./20240226_123821_ssc7_u0004_metadata.json",
+      "title": "Planet item metadata (JSON)",
+      "roles": [
+        "metadata"
+      ],
+      "type": "application/json",
+      "file:size": 1910,
+      "file:checksum": "d5101db062d405144d185202bd29701b1b56"
+    },
+    "pansharpened": {
+      "href": "./20240226_123821_ssc7_u0004_pansharpened_clip.tif",
+      "title": "Pansharpened multispectral, 16-bit (clipped to AOI)",
+      "roles": [
+        "data"
+      ],
+      "type": "image/tiff; application=geotiff",
+      "eo:bands": [
+        {
+          "name": "blue"
+        },
+        {
+          "name": "green"
+        },
+        {
+          "name": "red"
+        },
+        {
+          "name": "nir"
+        }
+      ],
+      "raster:bands": [
+        {
+          "data_type": "uint16",
+          "nodata": 0.0
+        },
+        {
+          "data_type": "uint16",
+          "nodata": 0.0
+        },
+        {
+          "data_type": "uint16",
+          "nodata": 0.0
+        },
+        {
+          "data_type": "uint16",
+          "nodata": 0.0
+        }
+      ],
+      "file:size": 24643900,
+      "file:checksum": "d5100a69189bc2bc4e010c2f06e02496b3fa"
+    },
+    "udm2": {
+      "href": "./20240226_123821_ssc7_u0004_pansharpened_udm2_clip.tif",
+      "title": "Usable Data Mask 2 (8-band) (clipped to AOI)",
+      "roles": [
+        "data-mask"
+      ],
+      "type": "image/tiff; application=geotiff",
+      "eo:bands": [
+        {
+          "name": "clear"
+        },
+        {
+          "name": "snow"
+        },
+        {
+          "name": "shadow"
+        },
+        {
+          "name": "haze_light"
+        },
+        {
+          "name": "haze_heavy"
+        },
+        {
+          "name": "cloud"
+        },
+        {
+          "name": "confidence"
+        },
+        {
+          "name": "udm1"
+        }
+      ],
+      "raster:bands": [
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        }
+      ],
+      "file:size": 2386260,
+      "file:checksum": "d510c57dbaffd0d71a9338a43a0bcb3a40c5"
+    },
+    "udm": {
+      "href": "./20240226_123821_ssc7_u0004_pansharpened_udm_clip.tif",
+      "title": "Legacy single-band Usable Data Mask (clipped to AOI)",
+      "roles": [
+        "data-mask"
+      ],
+      "type": "image/tiff; application=geotiff",
+      "raster:bands": [
+        {
+          "data_type": "uint8",
+          "nodata": 1.0
+        }
+      ],
+      "file:size": 230182,
+      "file:checksum": "d5108b7ea9a649b523abfb29c8c1eba65fc8"
+    },
+    "visual": {
+      "href": "./20240226_123821_ssc7_u0004_visual_clip.tif",
+      "title": "Visual (RGB) product, 8-bit with alpha (clipped to AOI)",
+      "roles": [
+        "visual"
+      ],
+      "type": "image/tiff; application=geotiff",
+      "eo:bands": [
+        {
+          "name": "red"
+        },
+        {
+          "name": "green"
+        },
+        {
+          "name": "blue"
+        },
+        {
+          "name": "alpha"
+        }
+      ],
+      "raster:bands": [
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        }
+      ],
+      "file:size": 8902158,
+      "file:checksum": "d510a18aca3c2d3b9215dec10b1fc61e410c"
+    }
+  }
+}

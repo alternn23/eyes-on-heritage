@@ -1,0 +1,52 @@
+{
+    "id": "20170616_082413_102a",
+    "type": "Feature",
+    "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+            [
+                [
+                    22.65421070343624,
+                    32.76842714666896
+                ],
+                [
+                    22.645176088144574,
+                    32.76054588652091
+                ],
+                [
+                    22.632248899243194,
+                    32.76751407384693
+                ],
+                [
+                    22.638147765293063,
+                    32.778160807693034
+                ],
+                [
+                    22.65421070343624,
+                    32.76842714666896
+                ]
+            ]
+        ]
+    },
+    "properties": {
+        "acquired": "2017-06-16T08:24:13.563258Z",
+        "anomalous_pixels": 0.01,
+        "cloud_cover": 0,
+        "ground_control": true,
+        "gsd": 3.9,
+        "instrument": "PS2",
+        "item_type": "PSScene",
+        "pixel_resolution": 3,
+        "provider": "planetscope",
+        "published": "2021-02-11T19:14:57Z",
+        "publishing_stage": "finalized",
+        "quality_category": "standard",
+        "satellite_azimuth": 179.8,
+        "satellite_id": "102a",
+        "strip_id": "552731",
+        "sun_azimuth": 100.5,
+        "sun_elevation": 60.8,
+        "updated": "2021-02-11T19:14:57Z",
+        "view_angle": 0.1
+    }
+}

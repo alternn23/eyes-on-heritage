@@ -1,0 +1,159 @@
+# cid class before after confidence note   (round 3, full-timeline review; for no_change: before/after = stable window)
+# Agadez destruction search hits = 2022 image softer / fewer shadows, 2020 darker -> hard no_change examples (dense blocks unchanged 2019-2026)
+Z038 no_change 2019 2026 high dense block unchanged; shadows/sharpness differ by year
+Z039 no_change 2019 2026 high dense block unchanged
+Z043 no_change 2019 2026 high dense block unchanged
+Z044 no_change 2019 2026 high dense block unchanged
+Z049 no_change 2019 2026 high dense block unchanged
+Z052 no_change 2019 2026 medium dense block unchanged
+Z054 no_change 2019 2026 high dense block unchanged
+Z057 no_change 2019 2026 high dense block unchanged
+Z066 no_change 2019 2026 high dense block unchanged
+Z068 no_change 2019 2026 high dense block unchanged
+Z069 no_change 2019 2026 medium dense block unchanged
+# Aleppo destruction hits = 2025 roof glare spots, winter shadows (2025/2026) and view angle -> hard no_change
+Z108 no_change 2022 2026 high same block; 2025 glare spot, winter shadows
+Z109 no_change 2022 2026 high same block; 2025 glare spot
+Z111 no_change 2022 2026 high same block; 2025 glare spot
+Z112 no_change 2022 2026 high same block; 2025 glare spot
+Z115 no_change 2022 2026 high same block; 2025 glare spot
+Z120 no_change 2022 2026 high same block; 2025 glare spot
+Z132 no_change 2022 2026 high same block; 2025 glare spot
+Z114 no_change 2022 2024 medium same corner; view angle differs
+Z117 no_change 2022 2024 medium same block; view angle differs
+Z124 no_change 2019 2026 high road junction; only cars differ
+Z126 no_change 2019 2026 high market street; only cars/stalls differ
+Z135 no_change 2019 2026 high car park; only cars differ
+Z129 no_change 2019 2026 medium roundabout unchanged
+Z133 no_change 2022 2026 medium same block; winter shadow 2025
+Z139 no_change 2022 2026 medium same block; winter shadow 2025
+# Derna destruction (Sept-2023 flood and post-flood clearance). Format extension: '| prior b a' = flood damage in that interval (pairs only inside it are not labelled)
+Z180 destruction 2023 2025 high houses (damaged in flood) cleared, road built | prior 2022 2023
+Z181 destruction 2023 2025 medium houses cleared to bare ground | prior 2022 2023
+Z182 destruction 2023 2025 high building removed, bare ground | prior 2022 2023
+Z184 destruction 2023 2025 high houses with blue roofs cleared | prior 2022 2023
+Z185 destruction 2023 2025 high buildings cleared to empty lot | prior 2022 2023
+Z187 destruction 2023 2025 medium houses partly cleared | prior 2022 2023
+Z189 destruction 2023 2025 high building cleared, road | prior 2022 2023
+Z190 destruction 2023 2025 high dense houses cleared to bare ground | prior 2022 2023
+Z192 destruction 2023 2025 medium houses cleared, one new building | prior 2022 2023
+Z193 destruction 2023 2025 high houses cleared to bare ground | prior 2022 2023
+Z194 destruction 2023 2025 medium houses partly cleared | prior 2022 2023
+Z195 destruction 2023 2025 high flood-damaged houses cleared | prior 2022 2023
+Z197 destruction 2023 2025 medium house removed, area landscaped | prior 2022 2023
+Z198 destruction 2022 2023 high houses destroyed by flood (mud)
+Z201 destruction 2022 2023 medium houses destroyed, area flooded
+Z202 destruction 2022 2023 high houses destroyed by flood (bare mud)
+Z203 soil_sealing 2023 2025 medium flood-mud garden strip replaced by concrete promenade | prior 2022 2023
+Z205 destruction 2023 2025 medium houses cleared | prior 2022 2023
+Z207 destruction 2023 2025 medium houses cleared to bare ground | prior 2022 2023
+Z208 destruction 2023 2025 high houses cleared to bare ground | prior 2022 2023
+Z209 destruction 2023 2025 high houses cleared to bare ground | prior 2022 2023
+Z210 destruction 2023 2025 high houses cleared for road | prior 2022 2023
+Z212 destruction 2023 2025 high building cleared to bare ground | prior 2022 2023
+Z214 destruction 2023 2025 high houses cleared to bare ground | prior 2022 2023
+Z215 destruction 2021 2022 medium small building removed
+# Marrakesh destruction hits = 2024 image blurred / 2022 shadows; no quake damage visible at 0.5 m -> a few hard no_change
+Z255 no_change 2019 2025 medium dense medina block unchanged; 2024 blurred
+Z259 no_change 2019 2025 medium dense medina block unchanged
+Z261 no_change 2019 2025 medium dense medina block unchanged
+Z270 no_change 2019 2025 medium street block unchanged
+Z280 no_change 2019 2025 medium riad block unchanged
+Z284 no_change 2019 2025 medium block unchanged
+# Timbuktu destruction hits = 2025 bluish haze (shadows vanish) and harsh 2021 shadows -> hard no_change (dense mud-brick blocks)
+Z325 no_change 2019 2026 high block unchanged; 2025 haze removes shadows
+Z326 no_change 2019 2026 high block unchanged; 2025 haze
+Z328 no_change 2019 2026 high block unchanged; 2025 haze
+Z329 no_change 2019 2026 high block unchanged; 2025 haze
+Z331 no_change 2019 2026 high block unchanged; 2025 haze
+Z336 no_change 2019 2026 high block unchanged; 2025 haze
+Z337 no_change 2019 2026 high block unchanged; 2025 haze
+Z338 no_change 2019 2026 high block unchanged; 2025 haze
+Z340 no_change 2019 2026 high block unchanged; 2025 haze
+Z341 no_change 2019 2026 high block unchanged; 2025 haze
+Z346 no_change 2019 2026 high block unchanged; 2025 haze
+Z348 no_change 2019 2026 high block unchanged; 2025 haze
+Z352 no_change 2019 2026 high block unchanged; 2025 haze
+Z353 no_change 2019 2026 high block unchanged; 2025 haze
+Z355 no_change 2019 2026 high block unchanged; 2025 haze
+Z357 no_change 2019 2026 high block unchanged; 2021 harsh shadows
+# Agadez soil-sealing hits: ground is unpaved sand in every year (2022 image smoother) -> NO soil sealing. Kept as hard no_change.
+Z004 no_change 2019 2026 medium sand street/courtyard unpaved in all years
+Z010 no_change 2019 2026 medium sand street unpaved in all years
+Z016 no_change 2019 2026 high open sand ground unchanged
+Z018 no_change 2019 2026 medium dense block unchanged
+Z025 no_change 2019 2026 high dense block unchanged
+Z026 no_change 2019 2026 high dense block unchanged
+Z027 no_change 2019 2026 high dense block unchanged
+Z032 no_change 2019 2026 medium dense block unchanged
+Z005 construction 2023 2025 medium small structures built along sand street
+Z009 construction 2022 2023 medium new building on open plot
+Z014 construction 2022 2023 medium new building on open plot
+Z017 construction 2022 2023 medium compound built up
+# Aleppo soil-sealing hits = SEASONAL vegetation (March 2018 / Feb 2020 green, dry otherwise) on ground that stays unsealed in every year.
+# These are the key confusers for soil_sealing ("green -> bare" is NOT sealing) -> hard no_change over the whole series.
+Z073 no_change 2017 2026 high seasonal grass on open plot; never paved
+Z074 no_change 2017 2026 high seasonal grass on Citadel slope; never paved
+Z075 no_change 2017 2026 high seasonal grass on Citadel slope; never paved
+Z078 no_change 2017 2026 high seasonal grass on slope; never paved
+Z079 no_change 2017 2026 high walled field, crops seasonal; never paved
+Z090 no_change 2017 2026 high garden/park vegetation seasonal
+Z092 no_change 2017 2026 high seasonal grass on slope; never paved
+Z094 no_change 2017 2026 high seasonal grass on slope; never paved
+Z095 no_change 2017 2026 high seasonal grass on open ground; never paved
+Z099 no_change 2017 2026 high seasonal grass beside road; never paved
+Z100 no_change 2017 2026 high seasonal grass on open ground; never paved
+Z102 no_change 2017 2026 high seasonal grass in park; never paved
+Z104 no_change 2017 2026 high seasonal grass on open strip; never paved
+Z105 no_change 2017 2026 high seasonal grass on Citadel glacis; never paved
+Z106 no_change 2017 2026 high walled yard, seasonal grass; never paved
+Z077 no_change 2022 2026 medium trees unchanged; winter shadows 2025
+Z080 no_change 2022 2026 medium trees unchanged; winter shadows 2025
+Z084 no_change 2022 2026 medium trees in courtyard unchanged; winter 2025
+Z097 no_change 2019 2026 high road; only cars differ
+Z103 no_change 2019 2026 high roundabout; only cars differ
+# Derna soil-sealing search: most hits are buildings removed after the flood (= DESTRUCTION, not sealing). Strict rule applied:
+#   building/house at the point before -> gone after                              => destruction (even if a road is later built there)
+#   open / bare / green ground before -> asphalt or concrete after                  => soil_sealing
+Z148 soil_sealing 2023 2025 medium bare flood-cleared lot paved as new road | prior 2022 2023
+Z161 soil_sealing 2023 2025 medium bare lot beside road paved (road widened) | prior 2022 2023
+Z144 destruction 2023 2025 medium houses cleared to bare lot | prior 2022 2023
+Z146 destruction 2023 2025 medium buildings removed, bare slab | prior 2022 2023
+Z151 destruction 2023 2025 high houses cleared to bare ground | prior 2022 2023
+Z152 destruction 2023 2025 medium buildings removed for road | prior 2022 2023
+Z153 destruction 2023 2025 high houses cleared to bare ground | prior 2022 2023
+Z154 destruction 2023 2025 medium building removed for road | prior 2022 2023
+Z157 destruction 2023 2025 high houses cleared, road | prior 2022 2023
+Z159 destruction 2023 2025 medium damaged building removed | prior 2022 2023
+Z163 destruction 2023 2025 medium houses partly cleared | prior 2022 2023
+Z165 destruction 2023 2025 high houses with blue roofs cleared | prior 2022 2023
+Z171 destruction 2023 2025 medium houses removed for road | prior 2022 2023
+Z175 destruction 2023 2025 high houses cleared to bare ground | prior 2022 2023
+Z179 destruction 2023 2025 medium houses removed for road | prior 2022 2023
+Z172 destruction 2022 2023 medium houses destroyed by flood
+Z164 construction 2023 2025 medium large new white building | prior 2022 2023
+Z178 construction 2023 2025 medium new white buildings after flood | prior 2022 2023
+# Marrakesh soil-sealing hits: medina roofs/courtyards, 2025 image flatter tone; no paving events visible -> a few hard no_change
+Z218 no_change 2019 2025 medium riad courtyard unchanged
+Z233 no_change 2019 2025 medium riad courtyards unchanged
+Z234 no_change 2019 2025 medium riad block unchanged
+Z236 no_change 2019 2025 medium street block unchanged
+Z229 no_change 2019 2025 high large riad unchanged; view angle differs
+# Timbuktu soil-sealing hits: sand lanes and courtyards, unpaved in every year -> no soil sealing; a few hard no_change
+Z290 no_change 2019 2026 high block and sand lanes unchanged
+Z293 no_change 2019 2026 high block unchanged
+Z305 no_change 2019 2026 medium block unchanged; 2021 harsh shadows
+Z321 no_change 2019 2026 high block unchanged; 2025 haze
+# ---- round 3b (asphalt search). Aleppo 2019-11 image has long low-sun shadows -> hard no_change; road resurfacing (already sealed) not labelled ----
+Q005 soil_sealing 2017 2018 medium rubble/dust-covered street paved with fresh asphalt
+Q002 no_change 2017 2024 high same building; Nov-2019 long shadows
+Q007 no_change 2017 2024 high same building; Nov-2019 long shadows
+Q008 no_change 2017 2024 medium same block; Nov-2019 long shadows
+Q012 no_change 2017 2024 high same building; Nov-2019 long shadows
+Q045 soil_sealing 2023 2025 medium bare plot grid (nursery/plots) replaced by paved concrete yard
+Q053 soil_sealing 2023 2025 medium bare dirt lot paved as new road and pavement | prior 2022 2023
+Q044 soil_sealing 2023 2025 medium junction rebuilt and paved over green island | prior 2022 2023
+Q057 construction 2023 2025 medium new white building after flood | prior 2022 2023
+Q080 no_change 2019 2025 medium paved parking/square; only cars differ
+Q075 no_change 2019 2026 high garden plots, seasonal green; never paved
+Q077 no_change 2019 2026 high open sand ground with trees; unchanged

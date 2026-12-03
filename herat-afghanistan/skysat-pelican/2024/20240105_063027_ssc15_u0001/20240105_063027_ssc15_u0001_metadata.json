@@ -1,0 +1,91 @@
+{
+    "id": "20240105_063027_ssc15_u0001",
+    "type": "Feature",
+    "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+            [
+                [
+                    62.18536954407367,
+                    34.33849078792193
+                ],
+                [
+                    62.18538568435844,
+                    34.33849151947992
+                ],
+                [
+                    62.18537304066999,
+                    34.34354120951895
+                ],
+                [
+                    62.18536257519519,
+                    34.3435407323549
+                ],
+                [
+                    62.18536543491856,
+                    34.35157333726006
+                ],
+                [
+                    62.18537078828861,
+                    34.35157358280976
+                ],
+                [
+                    62.18535466827812,
+                    34.35662086154984
+                ],
+                [
+                    62.18533959597867,
+                    34.35662015878081
+                ],
+                [
+                    62.18533603302727,
+                    34.359
+                ],
+                [
+                    62.2,
+                    34.359
+                ],
+                [
+                    62.2,
+                    34.333
+                ],
+                [
+                    62.1853687277245,
+                    34.333
+                ],
+                [
+                    62.18536954407367,
+                    34.33849078792193
+                ]
+            ]
+        ]
+    },
+    "properties": {
+        "acquired": "2024-01-05T06:30:27.375Z",
+        "clear_confidence_percent": 95,
+        "clear_percent": 100,
+        "cloud_cover": 0,
+        "cloud_percent": 0,
+        "ground_control_ratio": 1,
+        "gsd": 0.67,
+        "heavy_haze_percent": 0,
+        "item_type": "SkySatCollect",
+        "light_haze_percent": 0,
+        "pixel_resolution": 0.5,
+        "provider": "skysat",
+        "published": "2024-01-05T08:18:00Z",
+        "publishing_stage": "finalized",
+        "quality_category": "standard",
+        "satellite_azimuth": 226.4,
+        "satellite_id": "SSC15",
+        "shadow_percent": 0,
+        "snow_ice_percent": 0,
+        "strip_id": "s115_20240105T063027Z",
+        "sun_azimuth": 157.2,
+        "sun_elevation": 29.5,
+        "updated": "2024-01-06T04:46:41Z",
+        "view_angle": 18.2,
+        "visible_confidence_percent": 90,
+        "visible_percent": 100
+    }
+}

@@ -1,0 +1,114 @@
+# id verdict [suggested_class] note      verdict: doubt | wrongclass | unverif   (unlisted = looks OK)
+16 doubt - no visible change at point 2022->2023
+24 doubt - red patch 2022 gone by 2026; conflict point
+37 doubt - dense block looks same 2022->2023
+41 doubt - looks same 2022->2023
+1 unverif - before image 2023 vs hazy 2024
+15 unverif - 2024 image hazy
+38 unverif - 2024 image hazy
+53 doubt - looks same 2022->2023
+61 doubt - dense block looks same 2022->2023
+63 unverif - 2024 image hazy
+65 doubt - looks same 2022->2023
+76 doubt - point on road/parking; building is beside it
+88 doubt - looks same 2021->2022
+89 unverif - 2024 image hazy
+91 doubt - looks same 2021->2022
+97 doubt - point unchanged; new structure is beside it
+100 doubt - dense block looks same 2022->2023
+151 doubt - looks same 2022->2023
+157 doubt - blue roofs already present in 2022
+170 doubt - open ground in 2025 and 2026
+5 unverif - 2024 image hazy; building still present 2026
+39 doubt - building present in both 2022 and 2023
+54 doubt - sand/riverbed surface only, no structure
+133 doubt - looks same 2025->2026
+148 unverif - 2024 image hazy
+98 doubt - building at point rebuilt/changed between 2021 and 2026 (labelled no_change)
+110 doubt - new structure next to point by 2026 (labelled no_change)
+31 doubt - looks same 2021->2022
+49 wrongclass construction building built on the spot by 2026; no paving visible
+55 doubt - street looks same 2022->2023
+74 doubt - only a compound wall appears; ground unpaved
+111 doubt - looks same 2021->2022
+125 wrongclass construction buildings appear in 2025, not paving
+# NOTE: 'year' = change visible by that year (after-image); the before image can be any earlier year.
+126 doubt - point area looks same 2022->2023 and earlier
+156 doubt - courtyard/ground unchanged 2019->2020
+195 doubt - 2018 image off-nadir/blurred; no clear change 2017->2018
+233 doubt - rubble field in all years
+242 doubt - road junction looks the same 2017->2023
+280 unverif - 2021 image cloudy; change unclear
+321 doubt - 2025 and 2026 look alike; change not visible at point
+232 doubt - Citadel ground: only vegetation/season differences
+296 doubt - 2021 image cloud; ground texture only, no paving visible
+315 doubt - rubble/vegetation, no clear paving
+370 doubt - same building outline 2021-2025
+418 wrongclass destruction houses in 2022 gone by 2025 (flood channel); year likely 2023
+443 yearfix destruction houses intact in 2022, cleared by 2025 (Sept 2023 flood); year likely 2023
+387 yearfix destruction houses intact in 2022, cleared by 2025 (Sept 2023 flood); year likely 2023
+# Derna 2024 image (2024-02-26) is fully cloud-covered: never use it as before/after.
+# Derna no_change with year=2022: stable 2021->2022 only. Several were destroyed/changed by 2025 (flood),
+# so a no_change point must never be paired with an image after its 'year'.
+383 laterchange - stable 2021-2022; destroyed by 2025 (road)
+345 laterchange - stable 2021-2022; building gone by 2025
+400 laterchange - stable 2021-2022; building replaced by park by 2025
+432 laterchange - stable 2021-2022; cleared to sand by 2025
+372 laterchange - stable 2021-2022; changed by 2025
+371 laterchange - stable 2021-2022; changed by 2025
+366 laterchange - stable 2021-2022; rebuilt by 2025
+# Derna soil_sealing 2023: mostly gardens/fields/pitches buried by the Sept-2023 flood (mud/bare ground),
+# not concrete. Class convention of that team; keep label but treat as 'flood conversion of green space'.
+328 convention - pitch -> flood mud 2023 -> building 2025
+335 convention - fields -> bare ground
+360 convention - park trees -> mud 2023 -> new park 2025
+364 convention - garden -> mud/bare
+391 convention - field -> mud/bare
+399 convention - fields -> mud/bare
+410 convention - garden -> mud/bare
+413 convention - garden -> mud/bare
+414 convention - garden -> mud/bare
+439 convention - field -> mud/bare
+440 convention - garden -> mud/bare
+444 convention - field -> mud/bare
+441 laterchange - stable 2021-2022; destroyed by flood (2024-25)
+442 laterchange - stable 2021-2022; destroyed by flood (2024-25)
+# Marrakesh construction: small rooftop changes in dense medina; 2026 image hazy. Hard to verify at 0.5 m.
+474 doubt - same 2019->2020
+484 doubt - same 2019->2020 (2020 darker only)
+521 doubt - same 2019->2020
+554 doubt - same 2019->2020
+573 doubt - same 2019->2020 (2020 darker only); conflict point
+576 doubt - same 2019->2020
+581 doubt - same 2019->2020
+622 doubt - same 2019->2020
+533 doubt - same 2019->2020
+618 doubt - same 2019->2020
+559 doubt - same 2019->2020
+522 doubt - same 2019->2020
+# Marrakesh 2026 image (2026-02-21) is hazy/washed out: avoid as after-image.
+465 doubt - same 2019->2020 in dense medina
+496 doubt - same 2019->2020; conflict point
+567 doubt - same 2019->2020 in dense medina
+# Marrakesh 2024 has a no-data wedge: points 571, 616, 617, 620 fall in it -> skip 2024 for those.
+663 doubt - open ground/track in all years
+642 doubt - market/parking stalls (temporary), not a building
+672 doubt - looks same 2024->2025
+683 doubt - looks same 2022->2023
+753 doubt - open ground; small object 2021 gone by 2026
+725 doubt - looks same 2022->2023
+734 doubt - looks same 2022->2023
+670 doubt - looks same 2022->2023
+649 laterchange - court built over (white/red roof) by 2024; no_change wrong for 2019->2024+
+668 laterchange - painted court resurfaced by 2021
+669 laterchange - painted court resurfaced by 2021
+# Timbuktu no_change year=2019 probably means 'stable from 2019 onward' (whole series).
+716 laterchange - structure at point changes 2019->2021->2026
+744 laterchange - new red roof by 2026
+754 doubt - small structure removed by 2024 (labelled no_change)
+648 doubt - point on tree; buildings appear beside it
+690 doubt - 2021 image very dark; no paving visible
+695 doubt - at no-data edge; no visible paving
+739 doubt - building already present 2022; same 2022->2023
+740 doubt - building already present 2022; same 2022->2023
+747 doubt - building already present 2022; same 2022->2023

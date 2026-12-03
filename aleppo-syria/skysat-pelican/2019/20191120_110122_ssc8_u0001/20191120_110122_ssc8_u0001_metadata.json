@@ -1,0 +1,59 @@
+{
+    "id": "20191120_110122_ssc8_u0001",
+    "type": "Feature",
+    "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+            [
+                [
+                    37.17760378757755,
+                    36.19151767200697
+                ],
+                [
+                    37.15103666055151,
+                    36.19151767200697
+                ],
+                [
+                    37.15078313545698,
+                    36.2108700875558
+                ],
+                [
+                    37.17751890857747,
+                    36.21095496302602
+                ],
+                [
+                    37.17760378757755,
+                    36.19151767200697
+                ]
+            ]
+        ]
+    },
+    "properties": {
+        "acquired": "2019-11-20T11:01:22.437Z",
+        "clear_confidence_percent": 97,
+        "clear_percent": 100,
+        "cloud_cover": 0.0,
+        "cloud_percent": 0,
+        "ground_control_ratio": 1,
+        "gsd": 0.73,
+        "heavy_haze_percent": 0,
+        "item_type": "SkySatCollect",
+        "light_haze_percent": 0,
+        "pixel_resolution": 0.5,
+        "provider": "skysat",
+        "published": "2019-11-20T15:08:35Z",
+        "publishing_stage": "finalized",
+        "quality_category": "standard",
+        "satellite_azimuth": 90,
+        "satellite_id": "SSC8",
+        "shadow_percent": 0,
+        "snow_ice_percent": 0,
+        "strip_id": "s108_20191120T110122Z",
+        "sun_azimuth": 208.3,
+        "sun_elevation": 28.9,
+        "updated": "2019-11-20T15:08:35Z",
+        "view_angle": 4.1,
+        "visible_confidence_percent": 78,
+        "visible_percent": 100
+    }
+}

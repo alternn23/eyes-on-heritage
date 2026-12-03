@@ -1,0 +1,47 @@
+# cid class before after confidence note   (round 4: model-guided grid scan; changes only, confirmed on the full timeline)
+G000 construction 2022 2023 medium white-roofed building built in walled plot
+G001 construction 2023 2025 high new blue-roofed building
+G005 construction 2023 2025 medium new red-roofed structure
+G010 construction 2023 2025 medium new roofed structures in compound
+G011 construction 2023 2025 medium large new roofed building
+G018 construction 2021 2022 medium new red-roofed structure
+G019 construction 2025 2026 medium new red-roofed structure
+G026 construction 2022 2023 high building completed on walled plot (foundations 2021-22)
+G029 construction 2022 2023 medium multi-storey building built
+G088 construction 2022 2023 medium ruined block rebuilt with large light-roofed building
+G099 construction 2022 2023 high large courtyard building built on open lot
+G167 construction 2023 2025 high new large white building on flood-cleared lot | prior 2022 2023
+G179 destruction 2023 2025 high flood-damaged houses cleared, bare ground and road | prior 2022 2023
+G183 destruction 2023 2025 high flood-damaged houses cleared for road | prior 2022 2023
+G188 destruction 2023 2025 medium houses cleared to bare ground | prior 2022 2023
+G316 construction 2022 2023 medium large multi-storey building built on open plot
+G030 destruction 2023 2025 medium small walled structure removed, bare ground
+G111 destruction 2018 2019 medium dense informal shacks/structures cleared to bare ground
+G112 destruction 2023 2024 medium remaining ruined buildings cleared to flat ground
+G128 destruction 2024 2025 medium grid of standing ruin walls cleared to flat ground
+G130 destruction 2020 2022 medium ruins/rubble field cleared to flat ground
+G133 destruction 2022 2023 high dense block of buildings demolished to bare ground
+G190 destruction 2023 2025 high flood-damaged building cleared, road built | prior 2022 2023
+G191 destruction 2022 2023 high houses destroyed by flood
+G192 destruction 2023 2025 high buildings cleared to bare ground | prior 2022 2023
+G193 destruction 2022 2023 high houses destroyed by flood
+G194 destruction 2023 2025 high houses cleared to bare lot | prior 2022 2023
+G195 destruction 2023 2025 high houses cleared to bare ground | prior 2022 2023
+G196 destruction 2023 2025 medium walled compound removed | prior 2022 2023
+G198 destruction 2022 2023 high houses destroyed by flood
+G199 destruction 2023 2025 medium buildings cleared | prior 2022 2023
+G200 destruction 2023 2025 high flood-damaged building removed for road | prior 2022 2023
+G202 destruction 2022 2023 high houses destroyed by flood
+G205 destruction 2022 2023 high houses destroyed by flood
+G207 destruction 2022 2023 medium walled house and garden destroyed by flood
+G208 destruction 2022 2023 high houses destroyed by flood
+G210 destruction 2022 2023 medium houses destroyed by flood
+G213 destruction 2022 2023 high houses destroyed by flood
+G352 construction 2025 2026 medium swimming pool and paved yard built on open sand
+G056 construction 2023 2025 medium red-roofed building built in courtyard
+# Derna gardens buried by the 2023 flood: labelled only where a built/paved surface follows by 2025 (event interval spans the flood; 2022->2023 pairs left unlabelled)
+G217 soil_sealing 2022 2025 medium garden plots replaced by walled paved yard and road
+G229 soil_sealing 2022 2025 medium garden with trees replaced by paved road and parking
+G230 soil_sealing 2022 2025 medium garden plots replaced by paved road
+G223 construction 2022 2025 medium garden replaced by new white buildings
+G216 construction 2023 2025 medium new buildings on flood-cleared parking lot | prior 2022 2023

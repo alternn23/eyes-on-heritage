@@ -1,0 +1,60 @@
+{
+  "type": "Catalog",
+  "stac_version": "1.0.0",
+  "id": "derna-libya-skysat-pelican",
+  "title": "Derna, Libya \u2014 SkySat / Pelican yearly series",
+  "description": "One very-high-resolution SkySat or Pelican scene per year, clipped to the site AOI (5 scenes, 2021-06-29 to 2025-07-23). Each scene is in <year>/<scene-id>/.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "https://data.source.coop/planet/heritage-hackathon-2026/derna-libya/skysat-pelican/catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "license",
+      "href": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "type": "text/html",
+      "title": "CC BY-NC 4.0"
+    },
+    {
+      "rel": "item",
+      "href": "./2021/20210629_085427_ssc3_u0001/20210629_085427_ssc3_u0001.json",
+      "type": "application/geo+json",
+      "title": "2021 \u2014 SkySat 2021-06-29"
+    },
+    {
+      "rel": "item",
+      "href": "./2022/20220430_083957_ssc2_u0001/20220430_083957_ssc2_u0001.json",
+      "type": "application/geo+json",
+      "title": "2022 \u2014 SkySat 2022-04-30"
+    },
+    {
+      "rel": "item",
+      "href": "./2023/20230914_080110_ssc2_u0001/20230914_080110_ssc2_u0001.json",
+      "type": "application/geo+json",
+      "title": "2023 \u2014 SkySat 2023-09-14"
+    },
+    {
+      "rel": "item",
+      "href": "./2024/20240226_123821_ssc7_u0004/20240226_123821_ssc7_u0004.json",
+      "type": "application/geo+json",
+      "title": "2024 \u2014 SkySat 2024-02-26"
+    },
+    {
+      "rel": "item",
+      "href": "./2025/20250723_131543_ssc6_u0001/20250723_131543_ssc6_u0001.json",
+      "type": "application/geo+json",
+      "title": "2025 \u2014 SkySat 2025-07-23"
+    }
+  ]
+}

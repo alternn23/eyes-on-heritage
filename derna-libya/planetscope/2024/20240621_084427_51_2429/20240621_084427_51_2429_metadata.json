@@ -1,0 +1,62 @@
+{
+    "id": "20240621_084427_51_2429",
+    "type": "Feature",
+    "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+            [
+                [
+                    22.65421070343624,
+                    32.76842714666896
+                ],
+                [
+                    22.645176088144574,
+                    32.76054588652091
+                ],
+                [
+                    22.632248899243194,
+                    32.76751407384693
+                ],
+                [
+                    22.638147765293063,
+                    32.778160807693034
+                ],
+                [
+                    22.65421070343624,
+                    32.76842714666896
+                ]
+            ]
+        ]
+    },
+    "properties": {
+        "acquired": "2024-06-21T08:44:27.517744Z",
+        "anomalous_pixels": 0,
+        "clear_confidence_percent": 94,
+        "clear_percent": 100,
+        "cloud_cover": 0,
+        "cloud_percent": 0,
+        "data_version": "20240625T052446Z",
+        "ground_control": true,
+        "gsd": 3.2,
+        "heavy_haze_percent": 0,
+        "instrument": "PSB.SD",
+        "item_type": "PSScene",
+        "light_haze_percent": 0,
+        "pixel_resolution": 3,
+        "provider": "planetscope",
+        "published": "2024-06-25T02:05:40Z",
+        "publishing_stage": "finalized",
+        "quality_category": "standard",
+        "satellite_azimuth": 275.1,
+        "satellite_id": "2429",
+        "shadow_percent": 0,
+        "snow_ice_percent": 0,
+        "strip_id": "7387755",
+        "sun_azimuth": 104.6,
+        "sun_elevation": 64.6,
+        "updated": "2024-06-25T09:58:17Z",
+        "view_angle": 2.9,
+        "visible_confidence_percent": 69,
+        "visible_percent": 100
+    }
+}

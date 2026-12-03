@@ -1,0 +1,264 @@
+# id status [before after class] | second-event (before after class) | note
+# status: ok = framed interval & class confirmed | fix = corrected interval/class | u = plausible but unclear (keep, low weight) | x = no change of this kind visible at the point (drop as change)
+5 x
+25 u
+35 u
+36 ok
+39 x
+54 x
+75 ok
+132 u
+133 x
+148 u
+149 u
+235 ok
+236 ok
+237 ok
+238 ok
+239 ok
+287 ok
+309 ok
+367 ok
+376 ok
+377 ok | 2023 2025 soil_sealing | park/monument destroyed by flood, road built 2025
+378 ok
+379 ok | 2023 2025 soil_sealing | road built over cleared ground
+382 ok | 2023 2025 soil_sealing | road built over cleared ground
+# '| stop' = later years not checked/ambiguous -> no pairs after the change
+384 ok | 2023 2025 soil_sealing | road over cleared ground
+385 ok | stop | road destroyed by flood, bridge later
+387 ok | 2023 2025 soil_sealing | road over cleared ground
+388 ok | 2023 2025 soil_sealing | road over cleared ground
+412 ok | 2023 2025 construction | new houses after flood
+418 ok
+443 ok | 2023 2025 soil_sealing | road over cleared ground
+10045 ok | stop
+10054 ok
+10060 ok | stop
+10064 fix 2023 2025 destruction | houses still standing 2023, cleared for road by 2025
+10069 ok
+20002 fix 2022 2023 destruction | stop
+20003 fix 2022 2023 destruction | 2023 2025 soil_sealing | new road
+20016 fix 2023 2025 soil_sealing | bare ground at point turned into road
+20018 fix 2023 2025 destruction | building present 2023, foundations only 2025
+20020 fix 2022 2023 destruction | stop
+20030 fix 2022 2023 destruction | 2023 2025 soil_sealing | new road
+20033 x
+20036 fix 2022 2023 destruction | stop
+20083 fix 2022 2023 destruction | stop
+20084 fix 2022 2023 destruction | stop
+20086 fix 2022 2023 destruction | 2023 2025 soil_sealing | new road
+20094 fix 2022 2023 destruction | 2023 2025 soil_sealing | car park paved
+20097 fix 2022 2023 destruction | stop
+20101 fix 2022 2023 destruction | 2023 2025 soil_sealing | new road
+492 ok
+494 u
+504 x
+518 u
+522 x
+523 u
+524 u
+527 u
+533 x
+535 u
+541 u
+550 u
+559 x
+568 u
+574 u
+583 u
+584 u
+612 u
+618 x
+625 u
+626 u
+629 u
+# Marrakesh note: the 2023 image is 2023-07-28, BEFORE the 8 Sept 2023 earthquake -> quake damage first visible in 2024.
+659 u
+670 x
+682 ok
+684 ok
+693 ok | stop
+710 ok | stop
+730 ok
+732 ok | 2022 2023 construction | new building on cleared plot
+761 u
+764 ok
+767 u
+# ---- soil sealing (strict: open/green/bare ground -> impervious paving/asphalt/concrete) ----
+# status conv = organizers' Derna convention (green field/garden buried by flood mud): kept as soil_sealing, flagged, not soil sealing under the strict definition
+31 x
+55 x
+74 x
+111 x
+126 x
+129 fix 2022 2023 construction | sparse plot densely built (buildings, not paving)
+156 x
+168 u
+173 u
+175 u
+189 u
+190 fix 2018 2019 soil_sealing | junction paved 2018->2019 (already paved 2022)
+191 fix 2018 2019 soil_sealing | dirt street paved 2018->2019
+192 fix 2018 2019 soil_sealing | roundabout paved 2018->2019
+219 fix 2018 2019 soil_sealing | roundabout paved 2018->2019
+241 fix 2018 2019 soil_sealing | dirt road paved 2018->2019
+244 fix 2018 2019 soil_sealing | dirt junction paved 2018->2019
+246 fix 2019 2020 soil_sealing | rubble street rebuilt as concrete road 2019->2020
+259 fix 2018 2019 soil_sealing | dirt road paved 2018->2019
+261 fix 2019 2020 soil_sealing | rubble road paved 2019->2020
+266 ok
+283 ok
+285 u
+288 x
+290 u
+296 x
+305 u
+306 ok
+310 fix 2018 2019 soil_sealing | dirt road paved 2018->2019
+315 x
+328 conv | stop
+334 conv | stop
+335 conv | stop
+338 ok
+353 u
+354 conv | stop
+# '| prior b a unlabeled' = an unlabelled transient change (flood mud) happened in that interval before the labelled event
+360 conv | stop
+361 conv | stop
+364 conv | stop
+374 fix 2023 2025 soil_sealing | prior 2022 2023 unlabeled | garden -> flood mud -> road
+391 conv | stop
+399 conv | stop
+410 conv | stop
+413 conv | stop
+414 conv | stop
+435 conv | stop
+436 conv | stop
+439 conv | stop
+440 conv | stop
+444 conv | stop
+450 ok | prior 2022 2023 unlabeled | field -> flood mud -> paved road
+10053 conv | stop
+10067 ok
+10068 fix 2023 2025 soil_sealing | prior 2022 2023 unlabeled
+10071 fix 2023 2025 soil_sealing | prior 2022 2023 unlabeled
+20000 fix 2023 2025 soil_sealing | prior 2022 2023 unlabeled
+20001 fix 2023 2025 soil_sealing | prior 2022 2023 unlabeled
+20006 fix 2023 2025 soil_sealing | prior 2022 2023 unlabeled
+20008 fix 2023 2025 soil_sealing | prior 2022 2023 unlabeled
+20009 fix 2023 2025 soil_sealing | prior 2022 2023 unlabeled
+20010 fix 2023 2025 soil_sealing | prior 2022 2023 unlabeled
+20023 fix 2023 2025 soil_sealing | prior 2022 2023 unlabeled
+20027 fix 2023 2025 soil_sealing | prior 2022 2023 unlabeled
+20028 fix 2023 2025 soil_sealing | prior 2022 2023 unlabeled
+20034 fix 2023 2025 soil_sealing | prior 2022 2023 unlabeled
+20045 ok | stop
+20082 fix 2023 2025 soil_sealing | prior 2022 2023 unlabeled
+20091 fix 2023 2025 soil_sealing | prior 2022 2023 unlabeled
+465 x
+496 x
+567 x
+648 x
+687 u
+690 x
+695 x
+721 u
+739 ok | garden replaced by built-up surface (fits official definition)
+740 ok | garden replaced by built-up surface
+747 ok | garden replaced by built-up surface
+10165 u
+# ---- construction: unlisted = ok (framed interval confirmed) ----
+13 u
+16 u
+24 u
+37 u
+41 u
+42 u
+48 u
+49 u
+51 u
+53 x
+61 u
+63 u
+65 u
+76 x
+88 u
+91 u
+97 u
+100 u
+151 u
+157 u
+158 u
+170 x
+10000 fix 2019 2020 construction
+20209 u
+195 x
+202 u
+213 u
+233 x
+242 x
+268 u
+272 u
+273 u
+280 u
+321 x
+370 x
+# RULE derna: the Sept-2023 flood changed much of the city; pairs crossing 2022->2023 are only labelled where reviewed.
+# Derna extra points with interval 2022->2025 are re-dated to 2023->2025 with 'prior 2022 2023 unlabeled' (flood in between).
+20011 fix 2023 2025 construction | prior 2022 2023 destruction | houses flood-damaged 2023, new building 2025
+474 x
+484 x
+521 x
+554 x
+573 x
+576 x
+581 x
+622 x
+619 u
+627 u
+642 x
+# RULE usability: the per-point flatness test wrongly rejected bare ground before construction (e.g. Timbuktu 637-641, 2019).
+# -> only whole-scene bad images are excluded; local cloud test only for partially cloudy scenes (Aleppo 2021, Agadez 2018).
+663 x
+672 u
+683 u
+725 u
+734 u
+753 x
+750 ok | stop
+10154 fix 2019 2020 construction
+10163 u
+10166 fix 2019 2020 construction
+10169 fix 2019 2020 construction
+10170 fix 2020 2021 construction
+10187 u
+10190 fix 2022 2023 construction
+10193 fix 2022 2023 construction
+10196 fix 2024 2026 construction
+20271 fix 2021 2022 construction
+20273 u
+20321 u
+20322 u
+# ---- no_change timeline check (points with any interval score > 1.0). ok = stable across all usable years; ncwin a b = stable only a..b ----
+# RULE: Agadez 2018 scene is hazy/blurred everywhere -> excluded like Agadez 2024.
+98 ncwin 2019 2022
+20186 ncwin 2019 2021
+# RULE derna no_change: window 2021-2022 by default (Sept 2023 flood). Full 2021-2025 only where checked stable below.
+351 ok
+357 ok
+369 ok
+381 ok
+395 ok
+396 ok
+403 ok
+404 ok
+407 ok
+416 ok
+426 ok
+429 ok
+438 ok
+232 ncwin 2017 2020
+462 ncwin 2019 2023
+528 ncwin 2019 2022
+600 ncwin 2019 2022

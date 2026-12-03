@@ -1,0 +1,36 @@
+# round 4b (targeted Derna destruction/construction + Agadez construction)
+H064 construction 2023 2025 medium new blue/white-roofed structures in courtyard
+H066 construction 2023 2025 medium new roofed structures along street
+H067 construction 2023 2025 medium new blue-roofed building
+H069 construction 2023 2025 high red- and white-roofed buildings built on open plot
+H080 construction 2023 2025 medium new large roofed building in compound
+H085 construction 2023 2025 medium long white-roofed building built in walled plot
+H089 construction 2023 2025 medium new white-roofed building
+H056 construction 2023 2025 medium new white building after flood | prior 2022 2023
+H000 destruction 2023 2025 high flood-damaged houses cleared to bare ground | prior 2022 2023
+H001 destruction 2022 2023 high houses destroyed by flood
+H002 destruction 2023 2025 high flood-damaged buildings cleared, road built | prior 2022 2023
+H004 destruction 2022 2023 high houses and trees destroyed by flood
+H008 destruction 2023 2025 high houses cleared to bare ground | prior 2022 2023
+H009 destruction 2023 2025 high houses cleared, road built | prior 2022 2023
+H010 destruction 2023 2025 medium houses partly cleared | prior 2022 2023
+H011 destruction 2023 2025 medium houses cleared to bare ground | prior 2022 2023
+H013 destruction 2022 2023 medium building destroyed by flood
+H014 destruction 2022 2023 high houses destroyed by flood
+H018 destruction 2022 2023 high houses destroyed by flood
+H019 destruction 2022 2023 high houses destroyed by flood
+H021 destruction 2022 2023 high building with grid roof destroyed by flood
+H022 destruction 2023 2025 medium houses cleared | prior 2022 2023
+H026 destruction 2023 2025 high flood-damaged houses cleared, road built | prior 2022 2023
+H028 destruction 2022 2023 high houses destroyed by flood
+H029 destruction 2023 2025 high multi-storey building removed after flood | prior 2022 2023
+H030 destruction 2022 2023 medium houses destroyed by flood
+H032 destruction 2023 2025 medium damaged house cleared | prior 2022 2023
+H034 destruction 2023 2025 high flood-damaged building cleared to bare ground | prior 2022 2023
+H035 destruction 2022 2023 high houses destroyed by flood
+H037 destruction 2022 2023 high dense block destroyed by flood
+H038 destruction 2022 2023 high houses destroyed by flood
+H040 destruction 2023 2025 medium damaged buildings cleared, road built | prior 2022 2023
+H044 destruction 2022 2023 high houses destroyed by flood
+H045 destruction 2022 2023 medium houses destroyed by flood
+H046 destruction 2023 2025 high flood-damaged buildings cleared, road built | prior 2022 2023

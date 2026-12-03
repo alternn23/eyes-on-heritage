@@ -1,0 +1,318 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.1.0/schema.json",
+    "https://stac-extensions.github.io/proj/v1.1.0/schema.json",
+    "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/raster/v1.1.0/schema.json"
+  ],
+  "id": "20240105_063027_ssc15_u0001",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          62.18538568435844,
+          34.33849151947992
+        ],
+        [
+          62.18537304066999,
+          34.34354120951895
+        ],
+        [
+          62.18536257519519,
+          34.3435407323549
+        ],
+        [
+          62.18536543491856,
+          34.35157333726006
+        ],
+        [
+          62.18537078828861,
+          34.35157358280976
+        ],
+        [
+          62.18535466827812,
+          34.35662086154984
+        ],
+        [
+          62.18533959597867,
+          34.35662015878081
+        ],
+        [
+          62.18533603302727,
+          34.359
+        ],
+        [
+          62.2,
+          34.359
+        ],
+        [
+          62.2,
+          34.333
+        ],
+        [
+          62.1853687277245,
+          34.333
+        ],
+        [
+          62.18536954407367,
+          34.33849078792193
+        ],
+        [
+          62.18538568435844,
+          34.33849151947992
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    62.185336,
+    34.333,
+    62.2,
+    34.359
+  ],
+  "properties": {
+    "datetime": "2024-01-05T06:30:27.375Z",
+    "platform": "SSC15",
+    "constellation": "skysat",
+    "gsd": 0.67,
+    "eo:cloud_cover": 0,
+    "view:off_nadir": 18.2,
+    "view:sun_azimuth": 157.2,
+    "view:sun_elevation": 29.5,
+    "view:azimuth": 226.4,
+    "pl:item_type": "SkySatCollect",
+    "pl:clear_percent": 100,
+    "pl:quality_category": "standard",
+    "pl:strip_id": "s115_20240105T063027Z",
+    "pl:pixel_resolution": 0.5,
+    "pl:publishing_stage": "finalized",
+    "pl:clipped": true,
+    "heritage:site": "Herat, Afghanistan",
+    "heritage:series": "skysat-pelican",
+    "heritage:year": 2024,
+    "heritage:aoi_cover": 0.813,
+    "description": "0%-clear full-cover collects replaced by 100%-clear collect at 81% AOI cover Covers 81% of the AOI.",
+    "providers": [
+      {
+        "name": "Planet Labs PBC",
+        "roles": [
+          "producer",
+          "processor",
+          "licensor"
+        ],
+        "url": "https://www.planet.com/"
+      }
+    ],
+    "license": "CC-BY-NC-4.0",
+    "proj:epsg": 32641,
+    "proj:shape": [
+      5791,
+      2991
+    ],
+    "proj:transform": [
+      0.5,
+      0.0,
+      424938.0,
+      0.0,
+      -0.5,
+      3802264.5
+    ]
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "https://data.source.coop/planet/heritage-hackathon-2026/herat-afghanistan/skysat-pelican/2024/20240105_063027_ssc15_u0001/20240105_063027_ssc15_u0001.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "license",
+      "href": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "type": "text/html",
+      "title": "CC BY-NC 4.0"
+    }
+  ],
+  "assets": {
+    "metadata": {
+      "href": "./20240105_063027_ssc15_u0001_metadata.json",
+      "title": "Planet item metadata (JSON)",
+      "roles": [
+        "metadata"
+      ],
+      "type": "application/json",
+      "file:size": 2517,
+      "file:checksum": "d5104388a5ec13f049bf997ffe3b2ab924ac"
+    },
+    "pansharpened": {
+      "href": "./20240105_063027_ssc15_u0001_pansharpened_clip.tif",
+      "title": "Pansharpened multispectral, 16-bit (clipped to AOI)",
+      "roles": [
+        "data"
+      ],
+      "type": "image/tiff; application=geotiff",
+      "eo:bands": [
+        {
+          "name": "blue"
+        },
+        {
+          "name": "green"
+        },
+        {
+          "name": "red"
+        },
+        {
+          "name": "nir"
+        }
+      ],
+      "raster:bands": [
+        {
+          "data_type": "uint16",
+          "nodata": 0.0
+        },
+        {
+          "data_type": "uint16",
+          "nodata": 0.0
+        },
+        {
+          "data_type": "uint16",
+          "nodata": 0.0
+        },
+        {
+          "data_type": "uint16",
+          "nodata": 0.0
+        }
+      ],
+      "file:size": 69264601,
+      "file:checksum": "d510574f39ab0f20cc58cc0250ec06206694"
+    },
+    "udm2": {
+      "href": "./20240105_063027_ssc15_u0001_pansharpened_udm2_clip.tif",
+      "title": "Usable Data Mask 2 (8-band) (clipped to AOI)",
+      "roles": [
+        "data-mask"
+      ],
+      "type": "image/tiff; application=geotiff",
+      "eo:bands": [
+        {
+          "name": "clear"
+        },
+        {
+          "name": "snow"
+        },
+        {
+          "name": "shadow"
+        },
+        {
+          "name": "haze_light"
+        },
+        {
+          "name": "haze_heavy"
+        },
+        {
+          "name": "cloud"
+        },
+        {
+          "name": "confidence"
+        },
+        {
+          "name": "udm1"
+        }
+      ],
+      "raster:bands": [
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        }
+      ],
+      "file:size": 2001634,
+      "file:checksum": "d510d0061e379167ec029bcf2878e5077092"
+    },
+    "udm": {
+      "href": "./20240105_063027_ssc15_u0001_pansharpened_udm_clip.tif",
+      "title": "Legacy single-band Usable Data Mask (clipped to AOI)",
+      "roles": [
+        "data-mask"
+      ],
+      "type": "image/tiff; application=geotiff",
+      "raster:bands": [
+        {
+          "data_type": "uint8",
+          "nodata": 1.0
+        }
+      ],
+      "file:size": 152739,
+      "file:checksum": "d510f1d0a1146b2b8e34251a9a88cf4a5e4b"
+    },
+    "visual": {
+      "href": "./20240105_063027_ssc15_u0001_visual_clip.tif",
+      "title": "Visual (RGB) product, 8-bit with alpha (clipped to AOI)",
+      "roles": [
+        "visual"
+      ],
+      "type": "image/tiff; application=geotiff",
+      "eo:bands": [
+        {
+          "name": "red"
+        },
+        {
+          "name": "green"
+        },
+        {
+          "name": "blue"
+        },
+        {
+          "name": "alpha"
+        }
+      ],
+      "raster:bands": [
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        }
+      ],
+      "file:size": 34407111,
+      "file:checksum": "d51059afc774b569238ef5a6ec1658545d2d"
+    }
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "type": "Feature",
+  "stac_version": "1.0.0",
+  "stac_extensions": [
+    "https://stac-extensions.github.io/eo/v1.1.0/schema.json",
+    "https://stac-extensions.github.io/proj/v1.1.0/schema.json",
+    "https://stac-extensions.github.io/view/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json",
+    "https://stac-extensions.github.io/raster/v1.1.0/schema.json"
+  ],
+  "id": "20190806_082113_31_1069",
+  "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+      [
+        [
+          37.15103666055151,
+          36.19151767200697
+        ],
+        [
+          37.15078313545698,
+          36.2108700875558
+        ],
+        [
+          37.17751890857747,
+          36.21095496302602
+        ],
+        [
+          37.17760378757755,
+          36.19151767200697
+        ],
+        [
+          37.15103666055151,
+          36.19151767200697
+        ]
+      ]
+    ]
+  },
+  "bbox": [
+    37.150783,
+    36.191518,
+    37.177604,
+    36.210955
+  ],
+  "properties": {
+    "datetime": "2019-08-06T08:21:13.316141Z",
+    "platform": "1069",
+    "constellation": "planetscope",
+    "gsd": 4,
+    "eo:cloud_cover": 0,
+    "view:off_nadir": 3.1,
+    "view:sun_azimuth": 133.7,
+    "view:sun_elevation": 64.2,
+    "view:azimuth": 258.4,
+    "pl:item_type": "PSScene",
+    "pl:clear_percent": 100,
+    "pl:quality_category": "standard",
+    "pl:strip_id": "2579193",
+    "pl:pixel_resolution": 3,
+    "pl:publishing_stage": "finalized",
+    "pl:clipped": true,
+    "heritage:site": "Aleppo, Syria",
+    "heritage:series": "planetscope",
+    "heritage:year": 2019,
+    "heritage:aoi_cover": 1.0,
+    "providers": [
+      {
+        "name": "Planet Labs PBC",
+        "roles": [
+          "producer",
+          "processor",
+          "licensor"
+        ],
+        "url": "https://www.planet.com/"
+      }
+    ],
+    "license": "CC-BY-NC-4.0",
+    "proj:epsg": 32637,
+    "proj:shape": [
+      732,
+      809
+    ],
+    "proj:transform": [
+      3.0,
+      0.0,
+      333750.0,
+      0.0,
+      -3.0,
+      4008924.0
+    ]
+  },
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "https://data.source.coop/planet/heritage-hackathon-2026/aleppo-syria/planetscope/2019/20190806_082113_31_1069/20190806_082113_31_1069.json",
+      "type": "application/geo+json"
+    },
+    {
+      "rel": "license",
+      "href": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "type": "text/html",
+      "title": "CC BY-NC 4.0"
+    }
+  ],
+  "assets": {
+    "analytic_sr": {
+      "href": "./20190806_082113_31_1069_3B_AnalyticMS_SR_clip.tif",
+      "title": "Surface reflectance, 4-band, 16-bit (scaled x10000) (clipped to AOI)",
+      "roles": [
+        "data",
+        "reflectance"
+      ],
+      "type": "image/tiff; application=geotiff",
+      "eo:bands": [
+        {
+          "name": "blue"
+        },
+        {
+          "name": "green"
+        },
+        {
+          "name": "red"
+        },
+        {
+          "name": "nir"
+        }
+      ],
+      "raster:bands": [
+        {
+          "data_type": "uint16",
+          "nodata": 0.0
+        },
+        {
+          "data_type": "uint16",
+          "nodata": 0.0
+        },
+        {
+          "data_type": "uint16",
+          "nodata": 0.0
+        },
+        {
+          "data_type": "uint16",
+          "nodata": 0.0
+        }
+      ],
+      "file:size": 3830561,
+      "file:checksum": "d510d435f760b9b466101107f689feda004c"
+    },
+    "analytic_metadata": {
+      "href": "./20190806_082113_31_1069_3B_AnalyticMS_metadata_clip.xml",
+      "title": "Analytic product metadata (XML) (clipped to AOI)",
+      "roles": [
+        "metadata"
+      ],
+      "type": "application/xml",
+      "file:size": 9178,
+      "file:checksum": "d510345a34124c867b1682cd22d5f02cbbe7"
+    },
+    "visual": {
+      "href": "./20190806_082113_31_1069_3B_Visual_clip.tif",
+      "title": "Visual (RGB) product, 8-bit with alpha (clipped to AOI)",
+      "roles": [
+        "visual"
+      ],
+      "type": "image/tiff; application=geotiff",
+      "eo:bands": [
+        {
+          "name": "red"
+        },
+        {
+          "name": "green"
+        },
+        {
+          "name": "blue"
+        },
+        {
+          "name": "alpha"
+        }
+      ],
+      "raster:bands": [
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        }
+      ],
+      "file:size": 1682418,
+      "file:checksum": "d5102c05d9b0a7abe8243d1ff1c42d9ad6ae"
+    },
+    "udm2": {
+      "href": "./20190806_082113_31_1069_3B_udm2_clip.tif",
+      "title": "Usable Data Mask 2 (8-band) (clipped to AOI)",
+      "roles": [
+        "data-mask"
+      ],
+      "type": "image/tiff; application=geotiff",
+      "eo:bands": [
+        {
+          "name": "clear"
+        },
+        {
+          "name": "snow"
+        },
+        {
+          "name": "shadow"
+        },
+        {
+          "name": "haze_light"
+        },
+        {
+          "name": "haze_heavy"
+        },
+        {
+          "name": "cloud"
+        },
+        {
+          "name": "confidence"
+        },
+        {
+          "name": "udm1"
+        }
+      ],
+      "raster:bands": [
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        },
+        {
+          "data_type": "uint8"
+        }
+      ],
+      "file:size": 64016,
+      "file:checksum": "d510dae738faac7385adc673bec2085b9f60"
+    },
+    "metadata": {
+      "href": "./20190806_082113_31_1069_metadata.json",
+      "title": "Planet item metadata (JSON)",
+      "roles": [
+        "metadata"
+      ],
+      "type": "application/json",
+      "file:size": 1757,
+      "file:checksum": "d510ae7531290f244f548a573c67c5b6009a"
+    }
+  }
+}

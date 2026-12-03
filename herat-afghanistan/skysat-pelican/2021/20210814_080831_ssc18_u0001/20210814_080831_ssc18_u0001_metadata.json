@@ -1,0 +1,59 @@
+{
+    "id": "20210814_080831_ssc18_u0001",
+    "type": "Feature",
+    "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+            [
+                [
+                    62.182,
+                    34.359
+                ],
+                [
+                    62.2,
+                    34.359
+                ],
+                [
+                    62.2,
+                    34.333
+                ],
+                [
+                    62.182,
+                    34.333
+                ],
+                [
+                    62.182,
+                    34.359
+                ]
+            ]
+        ]
+    },
+    "properties": {
+        "acquired": "2021-08-14T08:08:31.312Z",
+        "clear_confidence_percent": 94,
+        "clear_percent": 100,
+        "cloud_cover": 0,
+        "cloud_percent": 0,
+        "ground_control_ratio": 0.97,
+        "gsd": 0.59,
+        "heavy_haze_percent": 0,
+        "item_type": "SkySatCollect",
+        "light_haze_percent": 0,
+        "pixel_resolution": 0.5,
+        "provider": "skysat",
+        "published": "2021-08-14T11:28:08Z",
+        "publishing_stage": "finalized",
+        "quality_category": "standard",
+        "satellite_azimuth": 312.9,
+        "satellite_id": "SSC18",
+        "shadow_percent": 0,
+        "snow_ice_percent": 0,
+        "strip_id": "s118_20210814T080831Z",
+        "sun_azimuth": 188.9,
+        "sun_elevation": 69.7,
+        "updated": "2021-08-15T06:41:04Z",
+        "view_angle": 13.3,
+        "visible_confidence_percent": 81,
+        "visible_percent": 100
+    }
+}

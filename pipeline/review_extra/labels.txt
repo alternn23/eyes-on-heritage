@@ -1,0 +1,37 @@
+# cid class before after confidence note
+X000 construction 2019 2022 high new white-roofed building in walled plot
+X001 construction 2019 2022 high new white structure in courtyard
+X002 construction 2019 2022 high new white roof
+X004 construction 2019 2022 high new white roof
+X009 construction 2019 2022 medium new small white structure
+X013 construction 2019 2022 medium new white roof
+X018 construction 2019 2022 medium new white roof
+X023 construction 2022 2025 high open courtyard roofed (white)
+X027 construction 2022 2025 medium compound with new buildings on open plot
+X035 construction 2022 2025 high open area densely built
+X039 construction 2022 2025 high sparse plot densely built (blue roofs)
+X043 construction 2022 2025 high courtyard compound roofed over
+X045 destruction 2022 2023 medium sports court destroyed by flood
+X053 soil_sealing 2022 2023 medium fields buried by flood (dataset convention)
+X054 destruction 2023 2025 medium building cleared, replaced by plaza
+X060 destruction 2022 2023 medium coastal road washed out by flood
+X064 destruction 2022 2025 medium houses cleared after flood
+X067 soil_sealing 2022 2025 medium rocky shore replaced by concrete seafront promenade
+X068 soil_sealing 2022 2025 medium rocky shore replaced by concrete seafront promenade
+X071 soil_sealing 2022 2025 medium rocky shore replaced by concrete seafront promenade
+X069 destruction 2022 2025 high houses and gardens destroyed by flood, cleared ground
+X074 construction 2023 2025 medium flood-damaged block rebuilt as new uniform buildings
+X076 construction 2023 2025 medium new houses built after flood
+X082 construction 2023 2025 medium new block buildings after flood
+# Marrakesh 2023->2024 and 2019->2022 candidates: no change clear enough at 0.5 m to label.
+X154 construction 2019 2022 high new white-roofed building on open ground
+X163 construction 2019 2022 medium new compound buildings on open plot
+X165 soil_sealing 2019 2022 medium dirt roads at junction paved
+X166 construction 2019 2022 medium ruined/open plot built up
+X169 construction 2019 2022 medium new white roof
+X170 construction 2019 2022 high new building on open ground
+X187 construction 2022 2025 medium open courtyard roofed (white)
+X190 construction 2022 2025 high building site completed as multi-storey building
+X193 construction 2022 2025 medium new building (blue roof) on open plot
+X196 construction 2022 2025 high new building on open ground
+# Marrakesh 2024->2025: Jemaa el-Fna stalls/market moves only; nothing labelled.

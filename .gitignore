@@ -1,0 +1,26 @@
+# OS / Python
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+
+# Planet imagery and anything derived from it (CC BY-NC; download from source.coop)
+*.tif
+*.tif.aux.xml
+*.jpg
+*.jpeg
+*.png
+share/
+presentation/
+
+# Large caches and build outputs
+pipeline/cache/
+*.npy
+*.npz
+*.parquet
+*.zip
+
+# Organizers' raw training data and an older copy of the organized dataset
+hackathon-data/train_dataset/
+hackathon-data/train_dataset_organized 2/
+aleppo-syria/eyes-on-heritage/

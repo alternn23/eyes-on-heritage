@@ -1,0 +1,90 @@
+{
+  "type": "Catalog",
+  "stac_version": "1.0.0",
+  "id": "aleppo-syria-skysat-pelican",
+  "title": "Aleppo, Syria \u2014 SkySat / Pelican yearly series",
+  "description": "One very-high-resolution SkySat or Pelican scene per year, clipped to the site AOI (10 scenes, 2017-08-14 to 2026-01-19). Each scene is in <year>/<scene-id>/.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "https://data.source.coop/planet/heritage-hackathon-2026/aleppo-syria/skysat-pelican/catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "license",
+      "href": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "type": "text/html",
+      "title": "CC BY-NC 4.0"
+    },
+    {
+      "rel": "item",
+      "href": "./2017/20170814_075320_ssc1_u0001/20170814_075320_ssc1_u0001.json",
+      "type": "application/geo+json",
+      "title": "2017 \u2014 SkySat 2017-08-14"
+    },
+    {
+      "rel": "item",
+      "href": "./2018/20180306_105253_ssc10_u0001/20180306_105253_ssc10_u0001.json",
+      "type": "application/geo+json",
+      "title": "2018 \u2014 SkySat 2018-03-06"
+    },
+    {
+      "rel": "item",
+      "href": "./2019/20191120_110122_ssc8_u0001/20191120_110122_ssc8_u0001.json",
+      "type": "application/geo+json",
+      "title": "2019 \u2014 SkySat 2019-11-20"
+    },
+    {
+      "rel": "item",
+      "href": "./2020/20200226_111642_ssc6_u0001/20200226_111642_ssc6_u0001.json",
+      "type": "application/geo+json",
+      "title": "2020 \u2014 SkySat 2020-02-26"
+    },
+    {
+      "rel": "item",
+      "href": "./2021/20211209_074340_ssc4_u0001/20211209_074340_ssc4_u0001.json",
+      "type": "application/geo+json",
+      "title": "2021 \u2014 SkySat 2021-12-09"
+    },
+    {
+      "rel": "item",
+      "href": "./2022/20220813_113154_ssc6_u0006/20220813_113154_ssc6_u0006.json",
+      "type": "application/geo+json",
+      "title": "2022 \u2014 SkySat 2022-08-13"
+    },
+    {
+      "rel": "item",
+      "href": "./2023/20230820_071220_ssc2_u0001/20230820_071220_ssc2_u0001.json",
+      "type": "application/geo+json",
+      "title": "2023 \u2014 SkySat 2023-08-20"
+    },
+    {
+      "rel": "item",
+      "href": "./2024/20240516_114601_ssc9_u0001/20240516_114601_ssc9_u0001.json",
+      "type": "application/geo+json",
+      "title": "2024 \u2014 SkySat 2024-05-16"
+    },
+    {
+      "rel": "item",
+      "href": "./2025/20251213_121743_ssc6_u0001/20251213_121743_ssc6_u0001.json",
+      "type": "application/geo+json",
+      "title": "2025 \u2014 SkySat 2025-12-13"
+    },
+    {
+      "rel": "item",
+      "href": "./2026/20260119_121946_ssc10_u0001/20260119_121946_ssc10_u0001.json",
+      "type": "application/geo+json",
+      "title": "2026 \u2014 SkySat 2026-01-19"
+    }
+  ]
+}

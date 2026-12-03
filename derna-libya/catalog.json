@@ -1,0 +1,54 @@
+{
+  "type": "Catalog",
+  "stac_version": "1.0.0",
+  "id": "derna-libya",
+  "title": "Derna, Libya",
+  "description": "Planet imagery of Derna, Libya for the Eyes on Heritage hackathon: yearly SkySat/Pelican and PlanetScope series clipped to the site AOI (15 scenes, 2017 to Feb 2026). See README.md.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "self",
+      "href": "https://data.source.coop/planet/heritage-hackathon-2026/derna-libya/catalog.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "license",
+      "href": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "type": "text/html",
+      "title": "CC BY-NC 4.0"
+    },
+    {
+      "rel": "describedby",
+      "href": "./README.md",
+      "type": "text/markdown",
+      "title": "README"
+    },
+    {
+      "rel": "related",
+      "href": "./aoi.geojson",
+      "type": "application/geo+json",
+      "title": "Site AOI"
+    },
+    {
+      "rel": "child",
+      "href": "./skysat-pelican/catalog.json",
+      "type": "application/json",
+      "title": "SkySat / Pelican yearly series"
+    },
+    {
+      "rel": "child",
+      "href": "./planetscope/catalog.json",
+      "type": "application/json",
+      "title": "PlanetScope yearly series"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+    "id": "20211209_074340_ssc4_u0001",
+    "type": "Feature",
+    "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+            [
+                [
+                    37.17760378757755,
+                    36.19151767200697
+                ],
+                [
+                    37.15103666055151,
+                    36.19151767200697
+                ],
+                [
+                    37.15078313545698,
+                    36.2108700875558
+                ],
+                [
+                    37.17751890857747,
+                    36.21095496302602
+                ],
+                [
+                    37.17760378757755,
+                    36.19151767200697
+                ]
+            ]
+        ]
+    },
+    "properties": {
+        "acquired": "2021-12-09T07:43:40.125Z",
+        "clear_confidence_percent": 63,
+        "clear_percent": 53,
+        "cloud_cover": 0.28,
+        "cloud_percent": 28,
+        "ground_control_ratio": 0.98,
+        "gsd": 0.79,
+        "heavy_haze_percent": 0,
+        "item_type": "SkySatCollect",
+        "light_haze_percent": 1,
+        "pixel_resolution": 0.5,
+        "provider": "skysat",
+        "published": "2021-12-09T12:23:40Z",
+        "publishing_stage": "finalized",
+        "quality_category": "standard",
+        "satellite_azimuth": 130.8,
+        "satellite_id": "SSC4",
+        "shadow_percent": 14,
+        "snow_ice_percent": 4,
+        "strip_id": "s104_20211209T074340Z",
+        "sun_azimuth": 154.2,
+        "sun_elevation": 26.4,
+        "updated": "2021-12-10T06:15:41Z",
+        "view_angle": 26.9,
+        "visible_confidence_percent": 58,
+        "visible_percent": 72
+    }
+}
